@@ -38,7 +38,7 @@ jobs:
           pnpm pp:worker
 
       - name: Decode App Icon
-        run: base64 -D app-icon.b64 > app-icon.png
+        run: base64 -D -i app-icon.b64 -o app-icon.png
 
       - name: Generate AppIcon
         run: |
